@@ -1,4 +1,4 @@
-# O(n) Complexity
+# O(n) Complexity  - Using HashMap(Dictionary)
 class Solution(object):
     def twoSum(self, nums, target):
         seen_dict = {}
@@ -10,7 +10,7 @@ class Solution(object):
         return []
 
 
-# O(n²) Complexity  - Brute Force method
+# O(n²) Complexity  - Brute Force method (Using nested loops)
 class Solution(object):
     def twoSum(self, nums, target):
         for i in range(len(nums)):
