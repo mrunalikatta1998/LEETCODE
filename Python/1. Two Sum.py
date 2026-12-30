@@ -1,4 +1,16 @@
-# O(n) Complexity  - Using HashMap(Dictionary)
+"""
+1. Two Sum (Easy)
+Link: https://leetcode.com/problems/two-sum/
+
+Problem: Return the indices of the two numbers that add up to target.
+Example:
+    Input:  nums = [2, 7, 11, 15], target = 9
+    Output: [0, 1]
+
+Approach 1 (hash map): store each number's index; for each number, check if target - number was seen.
+Time:  O(n) - one pass
+Space: O(n) - map stores up to n numbers
+"""
 class Solution(object):
     def twoSum(self, nums, target):
         seen_dict = {}
@@ -10,7 +22,11 @@ class Solution(object):
         return []
 
 
-# O(n²) Complexity  - Brute Force method (Using nested loops)
+"""
+Approach 2 (Brute Force): check every pair with nested loops.
+Time:  O(n^2) - every pair
+Space: O(1) - no extra structures
+"""
 class Solution(object):
     def twoSum(self, nums, target):
         for i in range(len(nums)):
