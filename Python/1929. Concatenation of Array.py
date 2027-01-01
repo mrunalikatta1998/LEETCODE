@@ -10,7 +10,7 @@ Example:
 """
 
 
-# Approach 1 - Two loops: copy nums once, then again.
+# Approach 1 - Brute Force - Two loops: copy nums once, then again.
 # Time:  O(n) - two loops one after the other (2n)
 # Space: O(n) - answer list of 2n items
 class Solution(object):
@@ -23,7 +23,7 @@ class Solution(object):
         return ans
 
 
-# Approach 2 - List + (shortest): join the list with itself.
+# Approach 2 - optimal - List + (shortest): join the list with itself.
 # Time:  O(n) - Python copies every item
 # Space: O(n) - new list of 2n items
 class Solution(object):
